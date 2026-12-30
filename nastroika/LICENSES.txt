@@ -1,0 +1,4 @@
+Шрифты Oranienbaum и Golos Text: SIL Open Font License 1.1 (https://openfontlicense.org).
+Oranienbaum: Copyright (c) 2012, Oleg Pospelov, Jovanny Lemonad.
+Golos Text: Copyright 2019 The Golos Text Project Authors.
+Записи инструментов (папка s, обрезаны и выровнены по громкости): npm-пакеты tonejs-instrument-*-mp3.
